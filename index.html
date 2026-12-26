@@ -198,7 +198,7 @@ body.tem-itens > footer{padding-bottom:96px}
 <section id="foto-familia" class="figs">
   <div class="wrap">
     <div class="titulo">
-      <h2>Figurinha com foto da família</h2>
+      <h2>Figurinha com foto da família ou individual</h2>
       <p>Figurinha personalizada com a foto da sua família em movimento: você envia a foto, e nós colocamos a roupa branca e damos movimento à foto, como nos modelos. Ideal para enviar no Ano-Novo. R$ 20,15.</p>
     </div>
     <div class="grade">
@@ -210,8 +210,8 @@ body.tem-itens > footer{padding-bottom:96px}
           <figure><video src="foto-familia-modelo-4.mp4" poster="foto-familia-modelo-4-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Modelo 3 de figurinha animada: menina sorrindo de óculos e gorro de Papai Noel acenando e a frase Feliz Natal!"></video><figcaption>Modelo 3</figcaption></figure>
         </div>
         <div class="info">
-          <h3><span class="num">P001</span>Figurinha com foto da família</h3>
-          <div class="linha"><span class="valor">R$ 20,15</span><button type="button" class="btn pick" data-tipo="foto" data-preco="2015" data-pick="P001 – Figurinha com foto da família">Adicionar</button></div>
+          <h3><span class="num">P001</span>Figurinha com foto da família ou individual</h3>
+          <div class="linha"><span class="valor">R$ 20,15</span><button type="button" class="btn pick" data-tipo="foto" data-preco="2015" data-pick="P001 – Figurinha com foto da família ou individual">Adicionar</button></div>
         </div>
       </article>
     </div>
@@ -464,7 +464,7 @@ body.tem-itens > footer{padding-bottom:96px}
     ordem.forEach(function(c){
       var l=car[c],m=meta[c];
       t+="\n• "+l.length+"x "+(m.anim?"Card animado ":m.foto?"":(m.gif?"GIF ":(m.fig?"Figurinha ":"Card ")))+c+" — "+brl(m.preco*l.length)+"\n";
-      if(m.foto){t+="   📷 Vou enviar "+(l.length>1?"as fotos":"a foto")+" da família aqui no WhatsApp.\n";return}
+      if(m.foto){t+="   📷 Vou enviar "+(l.length>1?"as fotos":"a foto")+" aqui no WhatsApp.\n";return}
       l.forEach(function(de,i){t+="   "+(l.length>1?(i+1)+") ":"")+rot(c)+": "+(de.trim()||"(sem nome)")+"\n"});
     });
     return t+"\nTotal: "+plural(n)+" — "+brl(valor());
@@ -491,7 +491,7 @@ body.tem-itens > footer{padding-bottom:96px}
       var d=document.createElement("li");d.className="dica";
       var dicas=[];
       if(temCard)dicas.push("Nos cards, escreva em “De:” o nome de quem está enviando.");
-      if(temFoto)dicas.push("Na figurinha com foto, você envia a foto da família pelo WhatsApp depois de fazer o pedido.");
+      if(temFoto)dicas.push("Na figurinha com foto, você envia a foto (da família ou individual) pelo WhatsApp depois de fazer o pedido.");
       if(temGif)dicas.push("Nos GIFs, escreva em “Nome:” o nome da pessoa que vai aparecer no GIF.");
       if(temFig)dicas.push("Nas figurinhas, escreva em “Nome:” o nome da pessoa que vai aparecer na figurinha.");
       if(dicas.length){d.textContent=dicas.join(" ");ul.appendChild(d)}
@@ -506,7 +506,7 @@ body.tem-itens > footer{padding-bottom:96px}
       bs[0].onclick=function(){mudar(c,-1)};bs[1].onclick=function(){mudar(c,1)};
       li.querySelector(".remover").onclick=function(){mudar(c,-l.length)};
       var box=li.querySelector(".de");
-      if(m.foto){box.textContent="📷 Depois de enviar o pedido, mande a foto da família na conversa do WhatsApp.";box.style.fontWeight="600";box.style.color="var(--verde)"}
+      if(m.foto){box.textContent="📷 Depois de enviar o pedido, mande a foto (da família ou individual) na conversa do WhatsApp.";box.style.fontWeight="600";box.style.color="var(--verde)"}
       else l.forEach(function(v,i){
         var lb=document.createElement("label"),sp=document.createElement("span"),inp=document.createElement("input");
         sp.textContent=(l.length>1?(m.gif?"GIF ":(m.fig?"Fig. ":"Card "))+(i+1)+" ":"")+rot(c)+":";
