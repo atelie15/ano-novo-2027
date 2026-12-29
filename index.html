@@ -63,7 +63,10 @@ section{padding:64px 0}
 #gifs .lupa{top:10px;bottom:auto}
 #animados .lupa{width:40px;height:40px}
 #animados .card .arte{aspect-ratio:4/5}
-#foto-familia .grade{grid-template-columns:minmax(0,380px)}
+#foto-familia .grade{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:20px}
+#foto-familia .grade>.card{flex:0 1 380px;min-width:0}
+#foto-familia .grade>.card.p-simples{flex:0 1 240px}
+#foto-familia .desc{color:var(--suave);font-size:.92rem;line-height:1.4}
 #foto-familia .card .arte.modelos{aspect-ratio:auto;display:grid;grid-template-columns:1fr;gap:6px;padding:6px;background:#fff}
 #foto-familia .modelos figure{margin:0;position:relative}
 #foto-familia .modelos video,#foto-familia .modelos img{width:100%!important;height:auto!important;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:10px}
@@ -194,6 +197,17 @@ body.tem-itens > footer{padding-bottom:96px}
         <div class="info">
           <h3><span class="num">P001</span>Figurinha com foto da família ou individual</h3>
           <div class="linha"><span class="valor">R$ 20,15</span><button type="button" class="btn pick" data-tipo="foto" data-preco="2015" data-pick="P001 – Figurinha com foto da família ou individual">Adicionar</button></div>
+        </div>
+      </article>
+
+      <article class="card p-simples">
+        <div class="arte modelos">
+          <figure><video src="foto-bandeira-cuba.mp4" poster="foto-bandeira-cuba-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Modelo de figurinha animada: homem sorrindo de camiseta branca segurando a bandeira de Cuba"></video></figure>
+        </div>
+        <div class="info">
+          <h3><span class="num">P002</span>Foto com Bandeira de Cuba</h3>
+          <p class="desc">Você envia a foto, e nós colocamos você segurando a bandeira de Cuba, com movimento.</p>
+          <div class="linha"><span class="valor">R$ 15,15</span><button type="button" class="btn pick" data-tipo="foto" data-preco="1515" data-pick="P002 – Foto com Bandeira de Cuba">Adicionar</button></div>
         </div>
       </article>
     </div>
