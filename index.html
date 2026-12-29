@@ -62,10 +62,13 @@ section{padding:64px 0}
 #gifs .lupa{top:10px;bottom:auto}
 #animados .lupa{width:40px;height:40px}
 #animados .card .arte{aspect-ratio:4/5}
-#foto-familia .grade{grid-template-columns:minmax(0,320px)}
+#foto-familia .grade{grid-template-columns:minmax(0,560px)}
 #foto-familia .card .arte.modelos{aspect-ratio:auto;display:grid;grid-template-columns:1fr;gap:6px;padding:6px;background:#fff}
 #foto-familia .modelos figure{margin:0;position:relative}
-#foto-familia .modelos video{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:10px}
+#foto-familia .modelos video,#foto-familia .modelos img{width:100%!important;height:auto!important;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:10px}
+#foto-familia .antes-depois figure{min-width:0}
+#foto-familia .antes-depois{grid-template-columns:1fr auto 1fr!important;align-items:center}
+#foto-familia .seta{font-size:1.8rem;font-weight:800;color:var(--vermelho);padding-bottom:20px}
 #foto-familia .modelos figcaption{text-align:center;color:var(--suave);font-weight:700;font-size:.8rem;padding-top:4px}
 #foto-familia .card .arte video{cursor:default}
 #foto-familia .card h3{font-size:1.1rem}
@@ -263,8 +266,10 @@ body.tem-itens > footer{padding-bottom:96px}
     <div class="grade">
 
       <article class="card">
-        <div class="arte modelos">
-          <figure><video src="foto-modelo-2027.mp4" poster="foto-modelo-2027-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Modelo de figurinha animada: família sorrindo de roupa branca segurando balões dourados com o número 2027"></video></figure>
+        <div class="arte modelos antes-depois">
+          <figure><img src="foto-modelo-2027-antes.jpg" alt="Antes: foto original da família sorrindo diante da árvore de Natal" width="720" height="720" loading="lazy"><figcaption>Antes: a sua foto</figcaption></figure>
+          <span class="seta" aria-hidden="true">→</span>
+          <figure><video src="foto-modelo-2027.mp4" poster="foto-modelo-2027-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Modelo de figurinha animada: família sorrindo de roupa branca segurando balões dourados com o número 2027"></video><figcaption>Depois: a figurinha</figcaption></figure>
         </div>
         <div class="info">
           <h3><span class="num">P001</span>Figurinha com foto da família ou individual</h3>
